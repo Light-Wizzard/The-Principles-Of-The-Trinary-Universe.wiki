@@ -23,11 +23,12 @@ most people have no idea what Bible I even refer to,
 but to be clear, it is the one that Kepler passed down to Galileo,
 and down to Sir Isaac Newton,
 so all this information is a fact to me, 
-and I do not argue facts.
+and I do not argue the facts.
 
-I also do not engage with Goats, or Sheep,
+I also do not engage with Goats or Sheep,
 I am a Military Dog,
 and the Bible was written only for Sheep to Follow,
+and IAM the Dog not the Shepard,
 so do not use the issue button,
 to try to argue Religion, 
 I will not have any talk of it whatsoever.
@@ -38,7 +39,7 @@ then I am in, otherwise, count me out.
 I tend to not care about others Opinions, 
 so do not bother me with them,
 this Repository is not a place to bash me,
-but a place to talk about bash scripts.
+but a place to talk about bash scripts with me.
 
 Sir Issac Newton wrote a lot about things that bothered him,
 I do the same,
@@ -50,3 +51,5 @@ since I may have read anything they have to say about it.
 The fact is, I do not like to argue,
 so if you do not get an answer to your issue,
 that was your answer.
+
+Tesla said we are Light Beings and was so upset at the Bankers, also known as Satan, wanted to Sell God, but selling our Souls as Electricity, and lying about it, as only Satan can, but this whole World is Satanic since everyone buys Souls, even Me Jeffrey in the Flesh is Satanic since I am forced to pay for Souls known as Electricity, and I believe Joel Olsten that we are all sinners, and we are all God's Children living in Sin, and he always has great stories about Sinners, but he took a vow of poverty and built a great Church, and Altering Boys is not really his thing, so I know he gets it, dealers of Souls, he just needs to talk more about the Science of God Being All Light without Darkness, but Free-Energy is Free, as in no Cost since Energy means God, it means to Free-God's Souls.
