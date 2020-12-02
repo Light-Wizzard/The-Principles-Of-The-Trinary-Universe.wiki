@@ -25,5 +25,9 @@ Shows lid open
 
 ![Briefcase-Outside-0166.png](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Outside-0166.png)
 
+Shown here with Arduino Uno mounted in a PCB holder, mounted to an Aluminum T-Slot Rail, that fully adjustable, this includes a Pi-4 with 8 GB RAM, mounted behind the 10" Capacitive Touchscreen, with two 12 VDC rechargeable battery packs. This shows another Work PCB in green, and you have plenty of room for test equipment, parts, and workspace.
+
+![Briefcase-Stations](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Front-0168.png)
+
 Video
 [Briefcase-Video.m4v](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Video.m4v)
