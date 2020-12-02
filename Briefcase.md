@@ -4,7 +4,7 @@ A briefcase is something most people know what it is, once they see one, so I wi
 ## Blender 3D Model
 [Blender 3D Model](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase.blend)
 
-## Screen shots
+## Screenshots
 This shows the inside Lock
 
 ![Briefcase-Inside-0001.png](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Inside-0001.png)
@@ -29,7 +29,9 @@ Shows lid open
 
 ![Briefcase-Outside-0166.png](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Outside-0166.png)
 
-Shown here with Arduino Uno mounted in a PCB holder, mounted to an Aluminum T-Slot Rail, that fully adjustable, this includes a Pi-4 with 8 GB RAM, mounted behind the 10" Capacitive Touchscreen, with two 12 VDC rechargeable battery packs. This shows another Work PCB in green, and you have plenty of room for test equipment, parts, and workspace.
+Shown here with Arduino Uno mounted in a PCB holder, mounted to an Aluminum T-Slot Rail, that is fully adjustable, this includes a Pi-4 with 8 GB RAM, mounted behind the 10" Capacitive Touchscreen, with two 12 VDC rechargeable battery packs, the black partition protects the lock mechanism. 
+
+This shows another Work PCB in green, and you have plenty of room for test equipment, parts, and workspace, I can add a tool rack to both sides of the Monitor, and a Screen Protector, ensuring everything is fastened down, and no loose parts are moving around during transport.
 
 ![Briefcase-Stations](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Front-0168.png)
 
