@@ -27,7 +27,7 @@ Shows lid open
 
 Shown here with Arduino Uno mounted in a PCB holder, mounted to an Aluminum T-Slot Rail, that is fully adjustable, this includes a Pi-4 with 8 GB RAM, mounted behind the 10" Capacitive Touchscreen, with two 12 VDC rechargeable battery packs, the black partition protects the lock mechanism. 
 
-This shows another Work PCB in green, and you have plenty of room for test equipment, parts, and workspace, I can add a tool rack to both sides of the Monitor, and a Screen Protector, ensuring everything is fastened down, and no loose parts are moving around during transport.
+This shows another Work PCB in green, and also the Camera Sliding Rails are in Green, and you have plenty of room for test equipment, parts, and workspace, I can add a tool rack to both sides of the Monitor, and a Screen Protector, ensuring everything is fastened down, and no loose parts are moving around during transport.
 
 ![Briefcase-Stations](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Front-0168.png)
 
