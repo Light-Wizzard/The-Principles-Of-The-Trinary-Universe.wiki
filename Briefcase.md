@@ -13,15 +13,11 @@ This shows the lock unlatched
 
 ![Briefcase-Inside-0036.png](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Inside-0036.png)
 
-This shows the lock unlocked
+This shows the lock unlocked and the lid opened.
 
 ![Briefcase-Inside-0066.png](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Inside-0066.png)
 
-This shows lip opening
-
-![Briefcase-Inside-0086.png](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Inside-0086.png)
-
-The shows the outside of the case, note Handle is on bottom
+This shows the outside of the case, note Handle is on bottom
 
 ![Briefcase-Outside-0001.png](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Outside-0001.png)
 
