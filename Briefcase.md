@@ -33,5 +33,9 @@ You have plenty of room for test equipment, parts, and workspace, I can add a to
 
 ![Briefcase-Stations](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Front-0168.png)
 
-Video
+## Videos
+Briefcase Video
 [Briefcase-Video.m4v](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-Video.m4v)
+
+Briefcase X-Y-Z Table Video
+[Briefcase-X-Y-Z-Table-Video.m4v](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/misc/projects/Briefcase-X-Y-Z-Table-Video.m4v)
