@@ -17,3 +17,5 @@ We view this 360 as a Year, so we are looking at snapshots of time, we only need
 Trying to explain the calendar and the zodiac is difficult since the Calendar is Time, but not based on a Frequency and Wavelength, which is true time, and I would change our Calendar to reflect this, so you do not have this confusing Zodiac way of tracking time while trying to align it to this frequency, means it only makes sense from a Musical viewpoint.
 
 The Tail is not set in stone, it has wiggle room, it is how we measure this time cut off that we begin to understand this, our Frequency depends on our Oil supply, deplete it, our Magnetosphere will be depleted, it is a one to one relationship.
+
+You need to view time as a Frequency and how much has passed as the wavelength, it is the distance traveled at that Frequency during that time, and when that signal goes through the Ground level, it will collapse its Magnetosphere, thus the End of Time.
