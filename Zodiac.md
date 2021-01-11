@@ -13,3 +13,5 @@ It takes millions of years for our Sun to make it around the Galaxy once, the an
 
 
 We view this 360 as a Year, so we are looking at snapshots of time, we only need to know when we change Frequency, so by tracking the Body of our Waveform, we know when this will happen, just remember when looking at this table, every Zodiac has a Century of Time you need to add to it, this is confusing to some, but not the Mayans, those Centuries did not get lost in time, this is a table of Frequency and not Time, as such, if you add the Century for every Zodiac all the time is accounted for, the issue is we do not track time by Frequency, that would solve this problem.
+
+Trying to explain the calendar and the zodiac is difficult since the Calendar is Time, but not based on a Frequency and Wavelength, which is true time, and I would change our Calendar to reflect this, so you do not have this confusing Zodiac way of tracking time while trying to align it to this frequency, means it only makes sense from a Musical viewpoint.
