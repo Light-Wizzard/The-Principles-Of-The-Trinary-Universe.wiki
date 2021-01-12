@@ -13,8 +13,7 @@ It takes millions of years for our Sun to make it around the Galaxy once, the an
 ![Trinary Math](https://github.com/Light-Wizzard/Perfect/blob/main/images/trinary.matrix.mathematics.galactic.track.table.png)
 This table was built using a computer program that is available here https://github.com/Light-Wizzard/galaxy-calculator as a GitHub Project, so you can examine the code to see how it works, but it is based on Frequency and Wavelength, and based on finding a pattern of Tracks our Suns follow as they orbit the Galaxy, so picture this
 ![galaxy](https://github.com/Light-Wizzard/Perfect/blob/main/images/galaxy-video.png)
-
-
+We are on Track 666, and if you calculate the distance you will know it is very accurate, I figured out the Math from the Torah.
 
 We view this 360 as a Year, so we are looking at snapshots of time, we only need to know when we change Frequency, so by tracking the Body of our Waveform, we know when this will happen, just remember when looking at this table, every Zodiac has a Century of Time you need to add to it, this is confusing to some, but not the Mayans, those Centuries did not get lost in time, this is a table of Frequency and not Time, as such, if you add the Century for every Zodiac all the time is accounted for, the issue is we do not track time by Frequency, that would solve this problem.
 
