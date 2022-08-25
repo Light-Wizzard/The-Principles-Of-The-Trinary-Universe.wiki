@@ -12,6 +12,12 @@ You can find [Next Cloud Support and Documents at https://nextcloud.com/support/
 
 They have a [Video page https://helpcenter.onlyoffice.com/video.aspx](https://helpcenter.onlyoffice.com/video.aspx)
 
+You can use their online version for Workspace and Personal, I have accounts in both, 
+and I like it so much, that I want to install it on my VPS account,
+so I can run the Workspace version there.
+
+To [install the Application on Linux, Windows, Mac, iOS, or Android https://www.onlyoffice.com/download-desktop.aspx](https://www.onlyoffice.com/download-desktop.aspx)
+
 These are some of the GitHub projects:
 
 * [all-in-one https://github.com/nextcloud/all-in-one](https://github.com/nextcloud/all-in-one)
