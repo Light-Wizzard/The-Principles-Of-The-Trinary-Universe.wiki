@@ -18,6 +18,16 @@ so I can run the Workspace version there.
 
 To [install the Application on Linux, Windows, Mac, iOS, or Android https://www.onlyoffice.com/download-desktop.aspx](https://www.onlyoffice.com/download-desktop.aspx)
 
+You have the [Applicatoin Directory https://www.onlyoffice.com/app-directory.aspx](https://www.onlyoffice.com/app-directory.aspx), 
+this is where you find plugins like [Speech](https://github.com/ONLYOFFICE/plugin-speech).
+
+You can find [Help https://helpcenter.onlyoffice.com/](https://helpcenter.onlyoffice.com/)
+
+You have [Developers https://api.onlyoffice.com/](https://api.onlyoffice.com/),
+you can find [Plugins and Macros https://api.onlyoffice.com/plugin/basic](https://api.onlyoffice.com/plugin/basic),
+and you will find how to add a [Plugin to the Desktop https://api.onlyoffice.com/plugin/installation/desktop](https://api.onlyoffice.com/plugin/installation/desktop),
+there you find how to add the [Speech Plugin https://api.onlyoffice.com/plugin/example/speech](https://api.onlyoffice.com/plugin/example/speech)
+
 These are some of the GitHub projects:
 
 * [all-in-one https://github.com/nextcloud/all-in-one](https://github.com/nextcloud/all-in-one)
