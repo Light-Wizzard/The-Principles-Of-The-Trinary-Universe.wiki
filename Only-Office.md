@@ -6,6 +6,10 @@ I decided on the [Workspace https://helpcenter.onlyoffice.com/installation/works
 
 I want [Next Cloud https://nextcloud.com/](https://nextcloud.com/) integration to save all my files on the server.
 
+You can compare [Next Cloud https://nextcloud.com/compare/](https://nextcloud.com/compare/) to other solutions.
+
+You can find [Next Cloud Support and Documents at https://nextcloud.com/support/](https://nextcloud.com/support/)
+
 They have a [Video page https://helpcenter.onlyoffice.com/video.aspx](https://helpcenter.onlyoffice.com/video.aspx)
 
 * [https://github.com/nextcloud/all-in-one](https://github.com/nextcloud/all-in-one)
