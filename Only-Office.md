@@ -31,13 +31,15 @@ there you find how to add the [Speech Plugin https://api.onlyoffice.com/plugin/e
 
 Steps to install Speech Plugin
 
-1. Download the [Speech Plugin from GitHub https://github.com/ONLYOFFICE/plugin-speech](https://github.com/ONLYOFFICE/plugin-speech), 
+Download the [Speech Plugin from GitHub https://github.com/ONLYOFFICE/plugin-speech](https://github.com/ONLYOFFICE/plugin-speech), 
 Click on Code, and then Download Zip, extract it, make a zip of all the files and store it in the root, rename it to plugin, 
 now rename the folder to "{D71C2EF0-F15B-47C7-80E9-86D671F9C595}", 
 now copy this folder to the sdkjs-plugins folder, this varies depending on OS:
 
 * Linux: /opt/onlyoffice/desktop editors/editors/sdkjs-plugins/
 * Windows: C:\Program Files\ONLYOFFICE\DesktopEditors\editors\sdkjs-plugins
+
+You might need to close the App, and you can click on the Plugin tab, and you should see Speech.
 
 If you want a Read Aloud feature so you do not have to read a web page, these will work.
 
