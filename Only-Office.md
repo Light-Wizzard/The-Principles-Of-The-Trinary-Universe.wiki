@@ -12,10 +12,12 @@ You can find [Next Cloud Support and Documents at https://nextcloud.com/support/
 
 They have a [Video page https://helpcenter.onlyoffice.com/video.aspx](https://helpcenter.onlyoffice.com/video.aspx)
 
-* [https://github.com/nextcloud/all-in-one](https://github.com/nextcloud/all-in-one)
-* [https://github.com/ONLYOFFICE/CommunityServer](https://github.com/ONLYOFFICE/CommunityServer)
-* [https://github.com/ONLYOFFICE/onlyoffice-nextcloud](https://github.com/ONLYOFFICE/onlyoffice-nextcloud)
-* [https://github.com/ONLYOFFICE/plugin-youtube](https://github.com/ONLYOFFICE/plugin-youtube)
-* [https://github.com/ONLYOFFICE/plugin-thesaurus](https://github.com/ONLYOFFICE/plugin-thesaurus)
-* [https://github.com/ONLYOFFICE/plugin-speech](https://github.com/ONLYOFFICE/plugin-speech)
-* [https://github.com/ONLYOFFICE/plugin-doc2md](https://github.com/ONLYOFFICE/plugin-doc2md)
+These are some of the GitHub projects:
+
+* [all-in-one https://github.com/nextcloud/all-in-one](https://github.com/nextcloud/all-in-one)
+* [Community Server https://github.com/ONLYOFFICE/CommunityServer](https://github.com/ONLYOFFICE/CommunityServer)
+* [onlyoffice-nextcloud https://github.com/ONLYOFFICE/onlyoffice-nextcloud](https://github.com/ONLYOFFICE/onlyoffice-nextcloud)
+* [plugin-youtube https://github.com/ONLYOFFICE/plugin-youtube](https://github.com/ONLYOFFICE/plugin-youtube)
+* [plugin-thesaurus https://github.com/ONLYOFFICE/plugin-thesaurus](https://github.com/ONLYOFFICE/plugin-thesaurus)
+* [plugin-speech https://github.com/ONLYOFFICE/plugin-speech](https://github.com/ONLYOFFICE/plugin-speech)
+* [plugin-doc2md https://github.com/ONLYOFFICE/plugin-doc2md](https://github.com/ONLYOFFICE/plugin-doc2md)
