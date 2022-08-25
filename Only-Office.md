@@ -1,10 +1,12 @@
 # Only Office
 
-I wanted to set up Only Office https://www.onlyoffice.com/ and thought I would make a Wiki page so others could see how I did it.
+I wanted to set up [Only Office https://www.onlyoffice.com/](https://www.onlyoffice.com/) and thought I would make a Wiki page so others could see how I did it.
 
-I decided on the Workspace https://helpcenter.onlyoffice.com/installation/workspace-install-linux.aspx
+I decided on the [Workspace https://helpcenter.onlyoffice.com/installation/workspace-install-linux.aspx](https://helpcenter.onlyoffice.com/installation/workspace-install-linux.aspx)
 
-They have a Video page https://helpcenter.onlyoffice.com/video.aspx
+I want [Next Cloud https://nextcloud.com/](https://nextcloud.com/) integration to save all my files on the server.
+
+They have a [Video page https://helpcenter.onlyoffice.com/video.aspx](https://helpcenter.onlyoffice.com/video.aspx)
 
 * [https://github.com/nextcloud/all-in-one](https://github.com/nextcloud/all-in-one)
 * [https://github.com/ONLYOFFICE/CommunityServer](https://github.com/ONLYOFFICE/CommunityServer)
