@@ -58,3 +58,11 @@ These are some of the GitHub projects:
 * [plugin-thesaurus https://github.com/ONLYOFFICE/plugin-thesaurus](https://github.com/ONLYOFFICE/plugin-thesaurus)
 * [plugin-speech https://github.com/ONLYOFFICE/plugin-speech](https://github.com/ONLYOFFICE/plugin-speech)
 * [plugin-doc2md https://github.com/ONLYOFFICE/plugin-doc2md](https://github.com/ONLYOFFICE/plugin-doc2md)
+
+## Next-Cloud
+
+To get the most out of this Solution, you will want to use Next Cloud, it has many features.
+
+Next Cloud has a [YouTube channel https://www.youtube.com/c/Nextcloud/videos](https://www.youtube.com/c/Nextcloud/videos)
+
+[Talk https://www.youtube.com/watch?v=dDUid67CeRQ](https://www.youtube.com/watch?v=dDUid67CeRQ)
